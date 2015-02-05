@@ -96,6 +96,8 @@ Run 'do-release-upgrade' to upgrade to it.
 Last login: Thu Feb  5 02:32:49 2015 from wsip-98-191-202-33.oc.oc.cox.net
 ```
 
+## Installing Desired Software Packages
 
+*TODO: need to copy Dockerfiles down from the EC2 instance.*
 
 
